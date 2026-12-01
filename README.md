@@ -157,6 +157,16 @@
   landlocked, без път) — всички отхвърлени. developerscyprus: само стари
   отхвърлени обяви ≤€25k; dom.com.cy без промяна. Bazaraki/Zyprus/
   buysellcyprus — 403. Няма нови съвпадения.
+- **Сканиране 2026-12-01:** altamira земя Никозия 284 / Ларнака 265
+  (цената вече се чете директно от списъка – `&euro;` в `<h3>` на
+  `minificha`; появиха се и обяви с код `cp…` (групи парцели), напр.
+  CP10224 Палехори – landlocked, CP10158 Ергатес – landlocked). 128
+  обяви ≤€25k извън CSV — всички landlocked/inaccessible, далечни села
+  в Ларнака (Ormideia, Xylofagou, Xylotymvou, Alaminos, Mazotos,
+  Alethriko, Anafotida, Agios Theodoros, Skarinou), или вече покрити
+  чрез CG (Малунта PR37930/37931 ⊂ CG10718). developerscyprus: само
+  стари отхвърлени обяви ≤€25k; dom.com.cy без промяна. Bazaraki/
+  Zyprus/buysellcyprus — 403. Няма нови съвпадения.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
