@@ -167,6 +167,16 @@
   чрез CG (Малунта PR37930/37931 ⊂ CG10718). developerscyprus: само
   стари отхвърлени обяви ≤€25k; dom.com.cy без промяна. Bazaraki/
   Zyprus/buysellcyprus — 403. Няма нови съвпадения.
+- **Сканиране 2026-12-03:** altamira земя Никозия 286 / Ларнака 263
+  (+CG/CP → 605 обекта; 180 ≤€25k или без цена извън CSV). Всички
+  отхвърлени: landlocked/inaccessible (114), далечни села в Ларнака (36),
+  Фамагуста (Avgorou, Liopetri, Frenaros, Deryneia – извън обхвата, идват
+  в списъка за Ларнака), Latsia PR41969 (90 м от път), CP групи над €25k
+  (CP10336 Дали €50k, CP10213 Псимолофу €175k, CP10320 Дали €156k,
+  CP10262 Политико €43k), CP10158 Ергатес – landlocked. Къщи ≤€25k: само
+  PR46111 (вече в CSV) и Пелендри (Лимасол); апартаменти – няма.
+  developerscyprus и dom.com.cy без промяна. Bazaraki/Zyprus/
+  buysellcyprus — 403. Няма нови съвпадения.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
