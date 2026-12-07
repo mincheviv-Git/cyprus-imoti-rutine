@@ -187,6 +187,15 @@
   далечни/Фамагуста, Athienou и Pyla (буферна зона), CP групи > €25k.
   developerscyprus и dom.com.cy без промяна. Bazaraki/Zyprus/
   buysellcyprus не са проверявани (постоянно 403).
+- **Сканиране 2026-12-07:** altamira земя Никозия 286 / Ларнака 263,
+  къщи 130 / апартаменти 75 (+40 CG/CP групи, 79 под-обяви извън CSV).
+  Всички ≤€25k извън CSV отхвърлени: landlocked/inaccessible без посочен
+  физически достъп, далечни села в Ларнака/Фамагуста, Troulloi и
+  PR38590 (буферна зона), под-обяви „само като част от“ CP групи > €25k
+  (CP10213/10262/10320/10336), CP10158 и CP10224 (landlocked), PR41969
+  (90 м от път). Къщи/апартаменти ≤€25k: само Пелендри (Лимасол).
+  developerscyprus и dom.com.cy без промяна. Bazaraki/Zyprus/
+  buysellcyprus — 403. Няма нови съвпадения.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
