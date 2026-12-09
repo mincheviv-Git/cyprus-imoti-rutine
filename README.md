@@ -196,6 +196,16 @@
   (90 м от път). Къщи/апартаменти ≤€25k: само Пелендри (Лимасол).
   developerscyprus и dom.com.cy без промяна. Bazaraki/Zyprus/
   buysellcyprus — 403. Няма нови съвпадения.
+- **Сканиране 2026-12-09:** altamira земя Никозия 285 / Ларнака 263,
+  къщи 115 / апартаменти 39 (+CG/CP групи, 44 под-обяви извън CSV).
+  Всички ≤€25k извън CSV отхвърлени: landlocked/inaccessible/enclosed
+  без посочен физически достъп (вкл. Kato Lefkara PR44164–44171, Sia
+  PR42967/68, Paleometocho PR40231/32, Kampia PR42714/20, Agioi
+  Trimithias PR15220/42456/57), далечни села в Ларнака/Фамагуста,
+  Athienou/Pyla (буферна зона). Нови CG групи (CG11443 Dromolaxia,
+  CG11447 Strovolos, CG11439 Lythrodontas) — всички > €100k.
+  developerscyprus (всички ≤€25k листнати 290+ дни) и dom.com.cy без
+  промяна. Bazaraki/Zyprus/buysellcyprus — 403. Няма нови съвпадения.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
