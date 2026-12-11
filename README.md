@@ -206,6 +206,19 @@
   CG11447 Strovolos, CG11439 Lythrodontas) — всички > €100k.
   developerscyprus (всички ≤€25k листнати 290+ дни) и dom.com.cy без
   промяна. Bazaraki/Zyprus/buysellcyprus — 403. Няма нови съвпадения.
+- **Сканиране 2026-12-11:** altamira земя Никозия 285 / Ларнака 263,
+  къщи 115 / апартаменти 39 (+51 CG/CP групи, 107 под-обяви извън CSV;
+  286 обекта проверени). Всички ≤€25k извън CSV отхвърлени:
+  landlocked/inaccessible/enclosed без посочен физически достъп (вкл.
+  Kampia PR42712/15/16/17, Kapedes PR32530 – 40 м от път, Latsia PR32886
+  – 3 м от път, Nisou PR33812, Analiontas PR35790, Alambra PR34642,
+  Paleometocho PR34160/34416, Aradippou PR45373, Psevdas PR36832/41007),
+  Xylotymvou PR39513/37776 (граничат с път, но далечни ~55+ км, до
+  Декелия), Лефкара, Фамагуста (Acheritou), Troulloi/буферна зона,
+  под-обяви на CP групи > €25k. Малунта CG10718 и Матиатис CG11218 — вече
+  в CSV. developerscyprus (същите стари ≤€25k) и dom.com.cy (€20k Агии
+  Вавациниас, €22.5k Пафос) без промяна. Bazaraki/Zyprus/buysellcyprus —
+  403. Няма нови съвпадения.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
