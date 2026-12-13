@@ -219,6 +219,17 @@
   в CSV. developerscyprus (същите стари ≤€25k) и dom.com.cy (€20k Агии
   Вавациниас, €22.5k Пафос) без промяна. Bazaraki/Zyprus/buysellcyprus —
   403. Няма нови съвпадения.
+- **Сканиране 2026-12-13:** altamira земя Никозия 285 / Ларнака 263,
+  къщи 115 / апартаменти 38 (+51 CG/CP групи; 252 обекта ≤€25k/без цена
+  извън CSV проверени). Всички отхвърлени: landlocked/inaccessible/
+  enclosed без посочен физически достъп (88; същите като 12-11 — Kampia,
+  Kapedes PR32530, Latsia PR32886/46110, Nisou, Analiontas, Alambra,
+  Paleometocho, Psevdas, Sia CG11219, Ergates CP10158), Latsia PR41969
+  (90 м от път), далечни Ларнака/Фамагуста (83, вкл. нови Agios Theodoros
+  PR46905/06/07), буферна зона (Troulloi, Athienou, Pyla, Mammari,
+  PR38590, Frenaros PR34226), над €25k (CP10203 Малунта €31k, CP10336/
+  10320 Дали, CP10213, CP10262). developerscyprus и dom.com.cy без
+  промяна. Bazaraki/Zyprus/buysellcyprus — 403. Няма нови съвпадения.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
