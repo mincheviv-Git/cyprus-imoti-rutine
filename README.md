@@ -230,6 +230,16 @@
   PR38590, Frenaros PR34226), над €25k (CP10203 Малунта €31k, CP10336/
   10320 Дали, CP10213, CP10262). developerscyprus и dom.com.cy без
   промяна. Bazaraki/Zyprus/buysellcyprus — 403. Няма нови съвпадения.
+- **Сканиране 2026-12-15:** altamira земя Никозия 285 / Ларнака 263,
+  къщи 115 / апартаменти 38 (616 обекта; инвентарът е същият като на
+  12-13, най-висок PR46907 — няма нови PR). 145 ≤€25k извън CSV — всички
+  отхвърлени по същите причини (landlocked/inaccessible, далечни
+  Ларнака/Фамагуста, буферна зона). Повторно проверени CG групи около
+  Никозия: CG11155 Лация (PR41969 – 90 м от път; PR41968 €40k), CG11316
+  (PR44792 €135k), CG10971 Палеометохо (landlocked), CG11137 Агии
+  Тримитиас (PR42456/57 landlocked), CG11056 (PR15220 landlocked),
+  CG11203 Кампия (PR42714/20 landlocked). developerscyprus и dom.com.cy
+  без промяна. Bazaraki/Zyprus/buysellcyprus — 403. Няма нови съвпадения.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
