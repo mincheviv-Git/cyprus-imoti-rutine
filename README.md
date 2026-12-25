@@ -277,6 +277,23 @@
   PR46334/CG11390 (55,9), Xylotymvou (57–60), Ormideia (62–66),
   Xylofagou (70+). Другите в тези села са landlocked без посочен достъп.
   developerscyprus и dom.com.cy без ново. Bazaraki/Zyprus/buysellcyprus — 403.
+- **Сканиране 2026-12-25 — ВАЖНО, buysellcyprus.com отново е четим:** през
+  WebFetch (curl още дава 403). Списък, най-евтини първо:
+  `/properties-for-sale/location-all-nicosia/type-land/sort-lp/page-N`
+  (и `all-larnaca`, `type-house`) с `offset: 180000` — 24 обяви/стр.;
+  ≤€25k = стр. 1–50 Никозия, 1–17 Ларнака. Гледай само ID над
+  най-високия вече прегледан (сега **9756314**; преди това 9115733) и
+  отваряй detail страницата — списъкът реже описанието. Най-много ~25
+  заявки наведнъж (иначе HTTP 429). Много обяви дублират Altamira или
+  по-стари buysell ID — сверявай по село + площ + цена. Добавени 73
+  обяви. Изключени: 9725306 Астромерити (буферна зона), Troulloi,
+  Athienou, Mosfili/Pigenia/Pyrgos (Тилирия), Ora, Vavla, Lageia, Spilia,
+  Flasou, Kato Drys, Vavatsinia (55+ км). Обяви с ID под 9115733 не са
+  преглеждани повторно.
+  **Zyprus** също отговаря (HTTP 200): `/search/sale/grid?location=Nicosia%2C%20Nicosia&type_top%5B%5D=-1&price_from=0&price_to=25000`
+  (−1 земя, 1 апартамент, 3 къща, 2 сграда) — 0 обяви ≤€25k в Никозия и
+  Ларнака. altamira (286/265 земя), developerscyprus, dom.com.cy — без
+  нови. Bazaraki — 403.
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
