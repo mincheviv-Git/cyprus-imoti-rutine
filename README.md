@@ -331,6 +331,17 @@
   добавена 9783981 Оду (€4,000, ~51 км, гранично); отхвърлена 9783978 Като
   Дрис (~56 км). developerscyprus и dom.com.cy (през WebFetch) — без нови.
   Zyprus и Bazaraki — 403, не са проверени.
+- **Сканиране 2027-01-01:** няма нови съвпадения. altamira (283/264 земя,
+  112 къщи, 29 апартаменти, 51 CG/CP групи) — описанията на 180-те обяви
+  ≤€25k или без цена извън CSV са препрочетени: landlocked/без посочен
+  достъп, далечни (Mazotos, Ormideia, Xylotymvou, Xylofagou, Agios
+  Theodoros), Athienou/Pyla или над бюджета. buysellcyprus (`sort-rl`,
+  стр. 1 за двете области; най-висок прегледан ID сега **9787573**) — без
+  нови ≤€25k; къщи/апартаменти/commercial — също. developerscyprus,
+  dom.com.cy (WebFetch) — без нови. Zyprus и Bazaraki — 403, не са
+  проверени. cyprus-property.com вече е паркиран домейн (обявен за
+  продажба в GoDaddy), без обяви. Забележка: PR40096 (Каймакли) е 1/3 дял,
+  но в CSV е със статус „Нова“; цената вече е €12,000 (беше €13,000).
 - [buysellcyprus.com](https://www.buysellcyprus.com/) — от 2026-09-09
   блокира автоматизирано извличане (Cloudflare, HTTP 403); при проверка
   на 2026-09-19 robots.txt вече НЕ съдържа изрична забрана за ClaudeBot
